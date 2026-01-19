@@ -1,0 +1,14 @@
+<h2> Ai Trip Planner</h2>
+
+<div class="form">
+    <label>Destination:</label>
+    <input type="text" [(ngModel)]="tripRequest.destination"  />
+
+    <label>Number of Days:</label>
+    <input type="number" [(ngModel)]="tripRequest.numberOfDays"/>
+
+    <label>Start Date:</label>
+    <input type="date" [(ngModel)]="tripRequest.startDate"/>
+
+    <button (click)="searchTrip()">Plan Trip</button>
+</div>
